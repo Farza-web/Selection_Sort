@@ -1,4 +1,4 @@
-# Selection_Sort# Selection Sort
+# Selection_Sort
 
 Selection Sort is a simple comparison-based sorting algorithm. It works by repeatedly finding the smallest element from the unsorted portion of the array and swapping it with the first unsorted element. After each pass, the sorted portion of the array grows from left to right until the entire array is sorted.
 
